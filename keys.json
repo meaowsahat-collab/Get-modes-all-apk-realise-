@@ -1,0 +1,45 @@
+{
+ "required": true,
+ "keys": [
+  {
+   "h": "fb8fa3b23e0b2f78e25aea107749613ef6845b26665d4794fea5a26fc352c64e",
+   "days": 2
+  },
+  {
+   "h": "029be90dd9643a5f647960667d413b11973e903842c23a661e07aa59b75bd51c",
+   "days": 2
+  },
+  {
+   "h": "7ba88f382211e2e9d9326d7edabac44318095167e590d3112f2da5c19701b9cd",
+   "days": 2
+  },
+  {
+   "h": "63d962c23d067016e77357e1981ca0c96ae6bcb10f19e526db6de4243663c4c1",
+   "days": 2
+  },
+  {
+   "h": "6f8dbf43e384345bcab559be410b81011339bf354e909d6684a7a713c7410e70",
+   "days": 2
+  },
+  {
+   "h": "2e53b657153032badd4957238a1213d5079380107332b5304821f3d4a298e858",
+   "days": 7
+  },
+  {
+   "h": "06adbced04273d2e8a89de0916c641c5be91841bad0fff7b2a84c29118ad7a9f",
+   "days": 7
+  },
+  {
+   "h": "ebbf2a3af10b09109f2d27ec1d949fad5b646b1f772ed3ca1587fc758db17170",
+   "days": 7
+  },
+  {
+   "h": "d53d8609229484cfa514993e0c3ae7427ae83f3a0a3fc77738c5330a6bc5a2c1",
+   "days": 30
+  },
+  {
+   "h": "834eabd17dbbd96c12ae8bc37b6bdc6adbe452a4037d847d2d86beced3328663",
+   "days": 30
+  }
+ ]
+}
